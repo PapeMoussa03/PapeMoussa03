@@ -32,7 +32,7 @@ I'm passionate about building reliable, scalable and secure software systems. My
 
 ### 🚀 Selected Projects
 
-- **[SavoirLAB](https://github.com/salih-dot-oss/savoirlab-nv)** — An educational platform built by and for students in computer science. Its mission is to improve access to academic resources and foster a collaborative and inclusive learning community. My contributions include frontend development and testing.
+- **SavoirLAB** — An educational platform built by and for students in computer science. Its mission is to improve access to academic resources and foster a collaborative and inclusive learning community. My contributions include frontend development and testing.
 
 - **StudyMate AI** — An AI-powered learning platform designed to help students learn through document summaries and interactive quizzes.
 
@@ -40,9 +40,9 @@ I'm passionate about building reliable, scalable and secure software systems. My
 
 - **SenTransport** — A transport application project focused on mobility needs in Dakar.
 
-- **[Personal Portfolio](https://github.com/PapeMoussa03/portfolio)** — My personal website showcasing my projects, skills and journey in software engineering.
+- **Personal Portfolio** — My personal website showcasing my projects, skills and journey in software engineering.
 
-- **[Note Manager Android](https://github.com/PapeMoussa03/note-manager-android)** — An Android application for managing personal notes.
+- **Note Manager Android** — An Android application for managing personal notes.
 
 ### 📚 Currently Learning
 
